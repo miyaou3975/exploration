@@ -1,0 +1,219 @@
+/*
+ * This is a manifest file that'll be compiled into application.css, which will include all the files
+ * listed below.
+ *
+ * Any CSS (and SCSS, if configured) file within this directory, lib/assets/stylesheets, or any plugin's
+ * vendor/assets/stylesheets directory can be referenced here using a relative path.
+ *
+ * You're free to add application-wide styles to this file and they'll appear at the bottom of the
+ * compiled file so the styles you add here take precedence over styles defined in any other CSS
+ * files in this directory. Styles in this file should be added after the last require_* statement.
+ * It is generally better to create a new file per style scope.
+ *
+ *= require_tree .
+ *= require_self
+ */
+
+ /*   First block   */
+ #First-block 
+ * {
+  padding: 300;
+  margin: 10000;
+}
+body {
+  min-height: 100vh;
+  position: relative; 
+ font-family: "Hiragino Kaku Gothic Pro", "ヒラギノ角ゴ Pro W3", "メイリオ",
+  Meiryo, "ＭＳ Ｐゴシック", sans-serif;
+  display: flex;
+  flex-direction: column;
+  background-color: #333c5e;
+  background-size: cover;
+  span,h1,h2,h3,h4 {
+    color: white;
+  }
+}
+header {
+  background-color: #333c5e;
+  height: 100px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header a {
+  text-decoration: none; 
+}
+header h1 {
+  margin-left: 20px;
+}
+.header-list {
+  display: flex;
+  align-items: center;
+}
+header ul {
+  display: flex;
+}
+header li {
+  list-style: none;
+  margin-right: 40px;
+}
+footer {
+  height: 20px;
+  background-color: #333c5e;
+  bottom: 0;
+  width: 150%;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  justify-content: flex-end;
+}
+/*   First block End   */
+
+/*   Second block   */
+#second-block {
+  background-color: #333333;
+  text-align: center;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+.info-title {
+  font-size: 40px;
+  font-family: serif;
+  margin-bottom: 20px;
+  color: #f0f0f0;
+  text-align: center;
+}
+.info-text {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #f0f0f0;
+  width: 70%;
+ hr {
+  height: 20px;
+  background-color: white;
+  width:50%;
+  border:none;
+ }
+}
+.font-small {
+    font-size: 15px;
+  }.about-container {
+  display: flex;
+  justify-content: flex-end;
+  flex-direction: row;
+  align-items: left;
+}
+
+.font-small {
+  font-size: 15px;
+}
+/*   Second block End   */
+
+/*   Third block Start   */
+#third-block {
+  background-color: #333333;
+  text-align: center;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+.kama-text {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: white;
+  width: 94%;
+}
+.about-kama {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: row;
+  align-items: center;
+}
+
+.font-small {
+    font-size: 15px;
+  }
+/*   Third block End   */
+
+/*   Forth block Start   */
+#Forth-block {
+  background-color: #949593;
+  text-align: right;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  padding-right: 100px;
+  border-right: 50px;
+}
+.sengo-text {
+  font-size: 20px;
+  margin-bottom: 80px;
+  color: white;
+  width: 98%;
+}
+
+.about-sengo {
+display: flex;
+justify-content: flex-end;
+flex-direction: row;
+align-items: left;
+}
+
+.font-small {
+font-size: 15px;
+}
+/*   Forth block End   */
+
+/*   Fifth block Start   */
+#Fifth-block {
+  background-color: #949593;
+  text-align: center;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  padding-right: 100px;
+  border-right: 50px;
+}
+.edo-text {
+  font-size: 20px;
+  margin-bottom: 80px;
+  color: white;
+  width: 94%;
+}
+.about-edo {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: row;
+  align-items: center;
+  }
+  
+  .font-small {
+  font-size: 15px;
+  }
+/*   Fifth block End   */
+
+/*   Sixth block Start   */
+#Sixth-block {
+  background-color: #949593;
+  text-align: center;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  padding-right: 100px;
+  border-right: 50px;
+}
+.meiji-text {
+  font-size: 20px;
+  margin-bottom: 80px;
+  color: white;
+  width: 99%;
+}
+.about-meiji {
+display: flex;
+justify-content: center;
+flex-direction: row;
+align-items: center;
+}
+
+.font-small {
+font-size: 15px;
+}
+/*   Sixth block End   */

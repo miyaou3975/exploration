@@ -15,10 +15,10 @@ Rails.application.routes.draw do
   get 'kyototop/link' => 'kyototop#link'
   get 'tweets/new' => 'tweets#new'
   get 'tweets' => 'tweets#index'
-  root 'kyototop#index'
   post 'tweets' => 'tweets#create'
   get 'tweets/:id' => 'tweets#show',as: 'tweet'
   patch 'tweets/:id' => 'tweets#update'
   delete 'tweets/:id' => 'tweets#destroy'
   get 'tweets/:id/edit' => 'tweets#edit', as:'edit_tweet'
+  root 'kyototop#index'
 end
