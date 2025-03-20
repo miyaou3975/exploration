@@ -49,8 +49,8 @@ header {
 header a {
   text-decoration: none; 
   image: url(Logo.jpg);
-    width:30;
-    height:30;
+    width:100px;
+    height:100px;
 }
 header h1 {
   margin-left: 20px;
@@ -100,22 +100,22 @@ footer {
   margin-bottom: 20px;
   color: #f0f0f0;
   width: 70%;
+  text-align: right;
+ }
  hr {
   height: 20px;
   background-color: white;
   width:50%;
-  border:none;
- }
-
+  border:none
 }
 .font-small {
     font-size: 15px;
   }.about-container {
   display: flex;
-  justify-content: flex-start;
+  justify-content: flex-end;
   flex-direction: row;
   align-items: center;
-  text-align: left;
+  text-align: right;
 }
 
 .font-small {
