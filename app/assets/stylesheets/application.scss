@@ -44,19 +44,16 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  image: url(Logo.jpg);
-    width:30;
-    height:30;
 }
 
 header a {
   text-decoration: none; 
+  image: url(Logo.jpg);
+    width:30;
+    height:30;
 }
 header h1 {
   margin-left: 20px;
-  image: url(Logo.jpg);
-    width:30%;
-    height:30%;
 }
 .header-list {
   display: flex;
