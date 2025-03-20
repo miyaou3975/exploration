@@ -13,6 +13,8 @@ Rails.application.routes.draw do
   # root "posts#index"
   get 'kyototop/index' => 'kyototop#index'
   get 'kyototop/link' => 'kyototop#link'
+  get 'b49b0dbd-8123-4710-b966-ddf2c49288a7', to: 'your_controller#your_action'
+  get '/:uuid', to: 'kyototop#show', constraints: { uuid: /[0-9a-fA-F\-]{36}/ }
   get 'tweets/new' => 'tweets#new'
   get 'tweets' => 'tweets#index'
   post 'tweets' => 'tweets#create'
