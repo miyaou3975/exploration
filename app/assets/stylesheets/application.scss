@@ -44,9 +44,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  image: url(Logo.jpg);
-    width: 30px;
-    height:30px
+  {img:src= "Logo.jpg" width:30px height:30px}
 }
 
 header a {
