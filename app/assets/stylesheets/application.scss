@@ -33,7 +33,7 @@ body {
   span,h1,h2,h3,h4 {
     color: white;
     image: url(Logo.jpg);
-      width: 3000px; 
+      width: 300px; 
       height: auto;
     }
   }
@@ -44,7 +44,9 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  {img:src= "Logo.jpg" width:30px height:30px}
+  image: url(Logo.jpg);
+    width: 30px;
+    height:30px
 }
 
 header a {
