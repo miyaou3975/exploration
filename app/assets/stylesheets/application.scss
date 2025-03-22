@@ -32,11 +32,9 @@ body {
   text-align:justify;
   span,h1,h2,h3,h4 {
     color: white;
-    image: url(Logo.jpg);
-      width: 100%; 
-      height: auto;
-    }
   }
+}
+   
 header {
   background-color: #333c5e;
   height: 100px;
@@ -48,10 +46,8 @@ header {
 
 head a {
   text-decoration: none; 
-  image: url(Logo.jpg);
-    width:100px;
-    height:100px;
 }
+
 header h1 {
   margin-left: 20px;
 }
