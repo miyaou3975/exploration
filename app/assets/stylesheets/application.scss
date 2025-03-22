@@ -15,7 +15,63 @@
  */
 
  /*   First block   */
- #First-block 
+ .container{
+     height: 300px;
+     width: 300px;
+     position: relative;
+}
+
+.image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    opacity: 0;
+    background-size: cover;
+    background-position: center 
+  center;
+      animation:
+  image-switch-animation 20s infinite;
+}
+
+.src1 {
+  background-image: url('/assets/images/Hashidate.jpg');
+}
+.src2 {
+  background_image: url('/assets/images/Byodoin.jpg');
+}
+.src3 {
+  background_image: url('/assets/images/funaya.jpg');
+}
+.src4 {
+  background_image: url('/assets/images/Inari.jpg');
+}
+
+  @keyframes image-switch-animation {
+      0%{ opacity: 0;}
+      5%{ opacity: 1;}
+      25%{ opacity: 1;}
+      30%{ opacity: 0;}
+      100%{ opacity: 0;}
+  }
+
+  .image:nth-of-type(1) {
+    animation-delay: 0s;
+  }
+  .image:nth-of-type(2) {
+    animation-delay: 5s;
+  }
+  .image:nth-of-type(3) {
+    animation-delay: 10s;
+  }
+  .image:nth-of-type(4) {
+    animation-delay: 15s;
+  }
+ /*   First block End   */
+
+ /*   Second block   */
+ #Second-block 
  * {
   padding: 300;
   margin: 10000;
@@ -34,7 +90,7 @@ body {
     color: white;
   }
 }
-   
+
 header {
   background-color: #333c5e;
   height: 100px;
@@ -73,10 +129,10 @@ footer {
   position: fixed;
   justify-content: flex-end;
 }
-/*   First block End   */
+/*   Second block End   */
 
-/*   Second block   */
-#second-block {
+/*   Third block   */
+#Third-block {
   background-color: #333333;
   text-align: center;
   padding-top: 100px;
@@ -117,10 +173,10 @@ footer {
 .font-small {
   font-size: 15px;
 }
-/*   Second block End   */
+/*   Third block End   */
 
-/*   Third block Start   */
-#third-block {
+/*   Forth block Start   */
+#Forth-block {
   background-color: #333333;
   padding-top: 10px;
   padding-bottom: 10px;
@@ -140,7 +196,7 @@ footer {
 }
 .about-kama {
   display: flex;
-  justify-content: flex-start;
+  justify-content: flex-end;
   flex-direction: row;
   margin: 30px auto;
 }
@@ -148,12 +204,12 @@ footer {
 .font-small {
     font-size: 15px;
   }
-/*   Third block End   */
+/*   Forth block End   */
 
-/*   Forth block Start   */
-#Forth-block {
+/*   Fifth block Start   */
+#Fifth-block {
   background-color: #949593;
-  text-align: left;
+  text-align: justify;
   padding-top: 100px;
   padding-bottom: 100px;
   padding-right: 100px;
@@ -168,20 +224,20 @@ footer {
 
 .about-sengo {
 display: flex;
-justify-content: flex-start;
+justify-content: flex-end;
 flex-direction: row;
 align-items: justify;
 image: url("Sengoku.jpg");
-text-align: left;
+text-align: center;
 }
 
 .font-small {
 font-size: 15px;
 }
-/*   Forth block End   */
+/*   Fifth block End   */
 
-/*   Fifth block Start   */
-#Fifth-block {
+/*   Sixth block Start   */
+#Sixth-block {
   background-color: #949593;
   text-align: center;
   padding-top: 100px;
@@ -206,10 +262,10 @@ font-size: 15px;
   .font-small {
   font-size: 15px;
   }
-/*   Fifth block End   */
+/*   Sixth block End   */
 
-/*   Sixth block Start   */
-#Sixth-block {
+/*   Seventh block Start   */
+#Seventh-block {
   background-color: #949593;
   text-align: center;
   padding-top: 100px;
@@ -233,4 +289,4 @@ align-items: center;
 .font-small {
 font-size: 15px;
 }
-/*   Sixth block End   */
+/*   Seventh block End   */
